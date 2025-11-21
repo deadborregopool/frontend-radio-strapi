@@ -24,3 +24,81 @@ body {
   color: var(--foreground);
   font-family: Arial, Helvetica, sans-serif;
 }
+/* --- IMPORTS DE TAILWIND (DEBEN IR AL PRINCIPIO) --- */
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* --- IMPORTS DE REACT-BIG-CALENDAR (DEBE IR DESPUÉS DE TAILWIND) --- */
+@import 'react-big-calendar/lib/css/react-big-calendar.css';
+
+/* --- AJUSTES MENORES PARA TAILWIND (OPCIONAL, PERO RECOMENDADO) --- */
+.rbc-calendar {
+    font-family: inherit;
+    border-radius: 0.5rem;
+    box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05);
+    background-color: #ffffff; 
+}
+
+.rbc-event {
+    background-color: #3b82f6; /* Tailwind Blue-500 */
+    border: none;
+    border-radius: 0.25rem;
+}
+
+.rbc-header {
+    padding: 0.75rem 0;
+    font-weight: 700;
+    color: #1f2937; /* Tailwind Gray-800 */
+}
+
+/* Clases de Tailwind Typography para el markdown en NoticiaDetail */
+/* Asegúrate de tener instalado @tailwindcss/typography */
+.prose {
+    /* Estilos base de typography */
+    max-width: none; /* para que el contenido ocupe todo el ancho disponible */
+}
+
+.prose h1, .prose h2, .prose h3, .prose h4, .prose h5, .prose h6 {
+    color: #1f2937; /* Gray-800 */
+    font-weight: 700;
+}
+
+.prose p {
+    line-height: 1.75;
+    color: #374151; /* Gray-700 */
+}
+
+.prose a {
+    color: #2563eb; /* Blue-600 */
+    text-decoration: underline;
+}
+
+.prose ul, .prose ol {
+    list-style-position: inside;
+    margin-left: 1rem;
+}
+
+.prose li {
+    color: #374151; /* Gray-700 */
+}
+
+.prose blockquote {
+    border-left-color: #60a5fa; /* Blue-400 */
+    color: #4b5563; /* Gray-600 */
+}
+
+.prose code {
+    background-color: #e5e7eb; /* Gray-200 */
+    padding: 0.2em 0.4em;
+    border-radius: 0.25rem;
+    color: #1f2937; /* Gray-800 */
+}
+
+.prose pre {
+    background-color: #1f2937; /* Gray-800 */
+    color: #f9fafb; /* Gray-50 */
+    border-radius: 0.5rem;
+    padding: 1rem;
+    overflow-x: auto;
+}
